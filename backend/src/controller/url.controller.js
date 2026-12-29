@@ -32,7 +32,7 @@ const shortUrl = asyncHandler( async (req,res) => {
     })
 
     res.status(200).json({
-        shortUrl
+        ...url
     })
 
     

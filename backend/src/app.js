@@ -9,7 +9,7 @@ app.use(cors({
     origin: "http://localhost:5173",
     credentials: true
 }));
-app.post("short-url",shortUrl);
+app.post("/api/shorten",shortUrl);
 app.get("/:shortCode",redirectToUrl)
 
 app.use((err, req, res, next) => {
