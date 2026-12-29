@@ -5,9 +5,12 @@ import cors from "cors"
 
 const app = express()
 app.use(express.json())
+const allowedOrigins = [
+  "http://localhost:5173",
+  process.env.CLIENT_URL    
+];
 app.use(cors({
-    origin: "http://localhost:5173",
-    credentials: true
+    origin: allowedOrigins
 }));
 app.post("/api/shorten",shortUrl);
 app.get("/:shortCode",redirectToUrl)
