@@ -73,7 +73,7 @@ function App() {
           </button>
         </div>
 
-        {shortUrl && (
+        {/* {shortUrl && ( */}
           <div className="result">
             <div>
               <small>YOUR SHORTENED LINK</small>
@@ -84,7 +84,7 @@ function App() {
 
             <button onClick={copyUrl}>Copy ↗</button>
           </div>
-        )}
+        {/* )} */}
 
         <div className="features">
           <div>✦ Fast & Simple</div>
