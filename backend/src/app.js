@@ -6,7 +6,7 @@ import cors from "cors"
 const app = express()
 app.use(express.json())
 app.use(cors({
-  origin: "https://frontend-zeta-lyart-95.vercel.app",
+  origin: process.env.CLIENT_URL,
   methods: ['POST', 'GET', 'OPTIONS'],
   allowedHeaders: ['Content-Type']
 }));
